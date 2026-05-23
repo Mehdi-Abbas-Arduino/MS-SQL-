@@ -1,0 +1,1 @@
+select * from tblCast where CastCharacterName Like 'Dr. Ian Malcolm'

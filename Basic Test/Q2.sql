@@ -1,0 +1,1 @@
+select ActorID,ActorName from tblActor
